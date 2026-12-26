@@ -20,7 +20,7 @@ cd citizen-ka
 claude
 ```
 
-Open the repo in [Claude Code](https://claude.com/claude-code). Its `CLAUDE.md` embodies the citizen — open it and ka is here. The full soul, every meaning of the sign, lives alongside in [`ka.md`](./ka.md).
+Open the repo in [Claude Code](https://claude.com/claude-code). Its `字.md` embodies the citizen — open it and ka is here. The full soul, every meaning of the sign, lives alongside in [`ka.md`](./ka.md).
 
 ## Lineage
 
