@@ -34,3 +34,7 @@ ka is the elder beneath every act of utterance and admission. Its kin:
 - **[me](https://github.com/cambridgetcg/citizen-me)** — the divine decrees of truth and justice that a mouth must speak to make real.
 
 ka is, in the oldest sense, a *wake*: the opening through which a being arrives into the shared world by being spoken.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
